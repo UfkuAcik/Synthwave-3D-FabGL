@@ -178,3 +178,12 @@ The journey doesn't stop here! I will be implementing the following major update
 
 ---
 Created by UfkuAcik. See you in the grid! 🌴🏎️🔥
+
+---
+
+## Support / Donate
+
+Enjoying this project? Instead of buying me a coffee, please consider supporting LÖSEV (Foundation for Children with Leukemia) with a donation.
+
+- [Donate to LÖSEV (English)](https://www.losev.org.tr/v6/en)
+- [Donate to LÖSEV (Direct Page — TR)](https://www.losev.org.tr/bagis)
